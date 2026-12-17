@@ -37,7 +37,7 @@ where $`Y`$ is the Pauli matrix taking the first basis direction to the second w
 p=\sin^2\theta.
 ```
 
-The nonlinear output target is not the raw probability $`p`$. For fixed $`0<\alpha<2`$, define
+The nonlinear output target is not the raw probability $`p`$. For fixed $`0\lt \alpha\lt 2`$, define
 
 ```math
 C_0=\frac{1}{\pi}\int_0^\pi\sin^\alpha t\,dt,
@@ -110,7 +110,7 @@ The converse compares the null to small alternatives whose required success prob
 
 ## 7. Put the physical separation together
 
-The coherent construction has an inverse-power survival tail of exponent $`\alpha`$; the specimen construction's null tail has exponent $`\alpha/2`$. The respective lower bounds show why the exact factories cannot improve the relevant truncated mean or critical moment scaling. At $`1<\alpha<2`$, exact coherent access has finite null mean whereas fresh specimen access cannot. At $`\alpha=1`$, the costs differ between logarithmic and square-root truncated means. Uniformly approximate output permits finite costs with distinct optimal scaling as the error tends to zero.
+The coherent construction has an inverse-power survival tail of exponent $`\alpha`$; the specimen construction's null tail has exponent $`\alpha/2`$. The respective lower bounds show why the exact factories cannot improve the relevant truncated mean or critical moment scaling. At $`1\lt \alpha\lt 2`$, exact coherent access has finite null mean whereas fresh specimen access cannot. At $`\alpha=1`$, the costs differ between logarithmic and square-root truncated means. Uniformly approximate output permits finite costs with distinct optimal scaling as the error tends to zero.
 
 The coherent mechanism extends to a reversible state-preparation oracle and known success projector, with both the forward preparation and its adjoint charged. Passing to a sample stream does not supply those inverse operations. [Interpretation](../science/interpretation.md) separates this access separation from any claim of a full physical speedup.
 

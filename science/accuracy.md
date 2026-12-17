@@ -10,9 +10,9 @@ For the clean coherent rotation factory, this is a cap of $`L`$ forward calls. T
 
 ```math
 \begin{cases}
-\varepsilon^{-(1-\alpha)/\alpha},&0<\alpha<1,\\
+\varepsilon^{-(1-\alpha)/\alpha},&0\lt \alpha\lt 1,\\
 \log(1/\varepsilon),&\alpha=1,\\
-1,&1<\alpha<2.
+1,&1\lt \alpha\lt 2.
 \end{cases}
 ```
 
@@ -53,7 +53,7 @@ B_N\ge c N^{1-\alpha/2}
 
 for every cutoff in the displayed range. Constants here do not depend on the algorithm or its chosen $`\varepsilon`$-dependent stopping strategy.
 
-When $`0<\alpha<1`$, choosing the largest integer cutoff in this range and using $`A_N\ge B_N^2/N`$ gives a lower bound on $`\mathbb E_0[T]`$ of order $`\varepsilon^{-(1-\alpha)/\alpha}`$. At $`\alpha=1`$, use the critical-moment multiscale argument over this same range, obtaining a logarithmic lower order $`\log(1/\varepsilon)`$. At $`1<\alpha<2`$, choose one fixed cutoff for all sufficiently small errors, yielding a strictly positive constant lower bound.
+When $`0\lt \alpha\lt 1`$, choosing the largest integer cutoff in this range and using $`A_N\ge B_N^2/N`$ gives a lower bound on $`\mathbb E_0[T]`$ of order $`\varepsilon^{-(1-\alpha)/\alpha}`$. At $`\alpha=1`$, use the critical-moment multiscale argument over this same range, obtaining a logarithmic lower order $`\log(1/\varepsilon)`$. At $`1\lt \alpha\lt 2`$, choose one fixed cutoff for all sufficiently small errors, yielding a strictly positive constant lower bound.
 
 For specimens, put $`\theta=N^{-1/2}`$. The same argument now permits a largest cutoff of order $`\varepsilon^{-2/\alpha}`$, because $`f_\alpha(N^{-1/2})\ge a' N^{-\alpha/2}`$. Use (6) in (8); whenever the target is at least $`16\varepsilon`$ the same proof as (7) gives
 

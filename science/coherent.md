@@ -35,7 +35,7 @@ Integrating the first integral by parts (the boundary term vanishes) yields
 =(\alpha+1)(C_{k-1}+C_k),
 ```
 
-which rearranges to the claimed recurrence. Consequently $`C_1/C_0=-\alpha/(2+\alpha)`$ and all later coefficients are negative, since the multiplier for $`k\ge2`$ is positive when $`0<\alpha<2`$.
+which rearranges to the claimed recurrence. Consequently $`C_1/C_0=-\alpha/(2+\alpha)`$ and all later coefficients are negative, since the multiplier for $`k\ge2`$ is positive when $`0\lt \alpha\lt 2`$.
 
 Put $`\beta=\alpha/2`$ and define
 
@@ -100,9 +100,9 @@ It tends to zero, proving almost-sure termination. The tail-sum identity gives, 
 ```math
 \mathbb E_\theta[\min(T,N)]=\sum_{k=1}^N s_k
 =\begin{cases}
-\Theta_\alpha(N^{1-\alpha}),&0<\alpha<1,\\
+\Theta_\alpha(N^{1-\alpha}),&0\lt \alpha\lt 1,\\
 \Theta(\log N),&\alpha=1,\\
-\Theta_\alpha(1),&1<\alpha<2.
+\Theta_\alpha(1),&1\lt \alpha\lt 2.
 \end{cases}
 ```
 
@@ -113,7 +113,7 @@ For any fixed $`r>0`$, the exact moment identity is
 =\sum_{k=1}^N(k^r-(k-1)^r)s_k.
 ```
 
-The weight difference is comparable to $`k^{r-1}`$ at fixed $`r`$. At $`r=\alpha`$ the sum is of logarithmic order, and for $`0<r<\alpha`$ the untruncated moment is finite.
+The weight difference is comparable to $`k^{r-1}`$ at fixed $`r`$. At $`r=\alpha`$ the sum is of logarithmic order, and for $`0\lt r\lt \alpha`$ the untruncated moment is finite.
 
 At the square-root point, the exact survival law simplifies to
 
@@ -133,7 +133,7 @@ R_\psi=2|\psi\rangle\langle\psi|-I,\qquad
 S_\Pi=I-2\Pi,\qquad G=R_\psi S_\Pi.
 ```
 
-For $`0<p<1`$, form the orthonormal vectors
+For $`0\lt p\lt 1`$, form the orthonormal vectors
 
 ```math
 |b\rangle=\frac{(I-\Pi)|\psi\rangle}{\sqrt{1-p}},

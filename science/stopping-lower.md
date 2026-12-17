@@ -77,13 +77,13 @@ c N^{-\alpha/2}\le\sqrt{f_\alpha(1/N)}
 
 Constants in the proof may depend on the fixed exponent and fixed parameter interval; none depend on the algorithm or on the cutoff in its large-$`N`$ regime.
 
-With $`0<\alpha<1`$, (2) and (4) give
+With $`0\lt \alpha\lt 1`$, (2) and (4) give
 
 ```math
 A_N\ge B_N^2/N\ge c'' N^{1-\alpha}.
 ```
 
-For $`1<\alpha<2`$, the same inequality gives a strictly positive bound at one fixed sufficiently large cutoff; monotonicity of $`A_N`$ gives a constant lower bound thereafter. At the critical exponent the single-scale result only yields a constant; the following multiscale argument establishes the missing logarithm.
+For $`1\lt \alpha\lt 2`$, the same inequality gives a strictly positive bound at one fixed sufficiently large cutoff; monotonicity of $`A_N`$ gives a constant lower bound thereafter. At the critical exponent the single-scale result only yields a constant; the following multiscale argument establishes the missing logarithm.
 
 ### Critical coherent moment
 
@@ -99,7 +99,7 @@ c\log M
 \end{aligned}
 ```
 
-The second line uses the integrable tail of $`N^{-2+\alpha/2}`$, because $`\alpha<2`$. The last is Cauchy–Schwarz. The harmonic sum is of logarithmic order, so
+The second line uses the integrable tail of $`N^{-2+\alpha/2}`$, because $`\alpha\lt 2`$. The last is Cauchy–Schwarz. The harmonic sum is of logarithmic order, so
 
 ```math
 \sum_{t=1}^M t^{\alpha-1}q_t\ge c'\log M.

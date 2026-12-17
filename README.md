@@ -4,7 +4,7 @@
 
 A Bernoulli factory transforms an unknown input probability into the probability of a single output bit. We study a fractional-power factory for one unknown qubit rotation. Both interfaces have the same input-state family and target, but one supplies an executable rotation and the other supplies only independent quantum states. Every invocation or specimen is charged until an actual classical stop.
 
-For fixed $`0<\alpha<2`$, set
+For fixed $`0\lt \alpha\lt 2`$, set
 
 ```math
 C_0=\frac{1}{\pi}\int_0^\pi \sin^\alpha x\,dx,
@@ -19,9 +19,9 @@ At the null instance $`\theta=0`$ (where output 1 must never occur for an exact 
 
 | Exponent | Executable coherent rotation | Fresh independent qubit specimens |
 | --- | --- | --- |
-| $`0<\alpha<1`$ | $`\Theta(N^{1-\alpha})`$ | $`\Theta(N^{1-\alpha/2})`$ |
+| $`0\lt \alpha\lt 1`$ | $`\Theta(N^{1-\alpha})`$ | $`\Theta(N^{1-\alpha/2})`$ |
 | $`\alpha=1`$ | $`\Theta(\log N)`$ | $`\Theta(\sqrt N)`$ |
-| $`1<\alpha<2`$ | $`\Theta(1)`$ | $`\Theta(N^{1-\alpha/2})`$ |
+| $`1\lt \alpha\lt 2`$ | $`\Theta(1)`$ | $`\Theta(N^{1-\alpha/2})`$ |
 
 The displayed costs are $`\mathbb E_0[\min(T,N)]`$, not deterministic deadline lower bounds. The optimal critical moment orders are $`\alpha`$ and $`\alpha/2`$, respectively: the corresponding truncated moments necessarily grow at least logarithmically, and the constructions attain that order. All strictly smaller positive moments are finite for the constructed protocols.
 
@@ -29,9 +29,9 @@ If the output probability may differ from the target by at most $`\varepsilon`$ 
 
 | Exponent | Coherent queries | Fresh specimens |
 | --- | --- | --- |
-| $`0<\alpha<1`$ | $`\Theta(\varepsilon^{-(1-\alpha)/\alpha})`$ | $`\Theta(\varepsilon^{-(2-\alpha)/\alpha})`$ |
+| $`0\lt \alpha\lt 1`$ | $`\Theta(\varepsilon^{-(1-\alpha)/\alpha})`$ | $`\Theta(\varepsilon^{-(2-\alpha)/\alpha})`$ |
 | $`\alpha=1`$ | $`\Theta(\log(1/\varepsilon))`$ | $`\Theta(1/\varepsilon)`$ |
-| $`1<\alpha<2`$ | $`\Theta(1)`$ | $`\Theta(\varepsilon^{-(2-\alpha)/\alpha})`$ |
+| $`1\lt \alpha\lt 2`$ | $`\Theta(1)`$ | $`\Theta(\varepsilon^{-(2-\alpha)/\alpha})`$ |
 
 These are matched resource-order laws at a fixed null instance, not a comparison of worst-case hardware execution times.
 

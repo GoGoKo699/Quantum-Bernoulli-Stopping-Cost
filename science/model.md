@@ -2,7 +2,7 @@
 
 ## One output bit, not an estimate
 
-Fix a known exponent $`0<\alpha<2`$. Define
+Fix a known exponent $`0\lt \alpha\lt 2`$. Define
 
 ```math
 C_0=\frac{1}{\pi}\int_0^\pi\sin^\alpha x\,dx,
@@ -18,7 +18,7 @@ c_\alpha=
 {2\Gamma((1+\alpha)/2)}.
 ```
 
-Since $`\sin^2 x\le\sin^\alpha x\le 1`$ on this interval, $`1/2<c_\alpha<1`$ for the specified open exponent range. The requested random bit $`B`$ has probability $`F_\alpha(p)`$ of being one. The task is to sample this one binary variable, **not** to report a number estimating $`p`$ or its power with high probability. For an output having one-probability $`g(p)`$, error is the absolute bias error $`|g(p)-F_\alpha(p)|`$, equivalently the total variation distance of the two binary distributions. All terminating outcomes count.
+Since $`\sin^2 x\le\sin^\alpha x\le 1`$ on this interval, $`1/2\lt c_\alpha\lt 1`$ for the specified open exponent range. The requested random bit $`B`$ has probability $`F_\alpha(p)`$ of being one. The task is to sample this one binary variable, **not** to report a number estimating $`p`$ or its power with high probability. For an output having one-probability $`g(p)`$, error is the absolute bias error $`|g(p)-F_\alpha(p)|`$, equivalently the total variation distance of the two binary distributions. All terminating outcomes count.
 
 The scale $`c_\alpha`$ is fixed and known. It is needed to normalize the positive harmonic mixture used in the coherent construction. An unscaled fractional power over the complete interval is not asserted as the coherent upper theorem. At the square-root point $`\alpha=1`$, the target is $`(\pi/4)\sqrt p`$.
 
@@ -68,9 +68,9 @@ For exact factories, as $`N\to\infty`$ with fixed exponent, every admissible fac
 
 | Exponent | Coherent $`A_N`$ | Specimen $`A_N`$ |
 |---|---|---|
-| $`0<\alpha<1`$ | $`\Theta_\alpha(N^{1-\alpha})`$ | $`\Theta_\alpha(N^{1-\alpha/2})`$ |
+| $`0\lt \alpha\lt 1`$ | $`\Theta_\alpha(N^{1-\alpha})`$ | $`\Theta_\alpha(N^{1-\alpha/2})`$ |
 | $`\alpha=1`$ | $`\Theta(\log N)`$ | $`\Theta(\sqrt N)`$ |
-| $`1<\alpha<2`$ | $`\Theta_\alpha(1)`$ | $`\Theta_\alpha(N^{1-\alpha/2})`$ |
+| $`1\lt \alpha\lt 2`$ | $`\Theta_\alpha(1)`$ | $`\Theta_\alpha(N^{1-\alpha/2})`$ |
 
 The critical truncated moments are also tight:
 
@@ -83,7 +83,7 @@ The critical truncated moments are also tight:
 \end{aligned}
 ```
 
-Different positive constants may depend on the fixed exponent, and on a fixed promise neighborhood if it is smaller than the displayed interval, not on the algorithm. The explicit constructions attain the log orders and have finite moments of every positive order strictly below their respective critical exponent. In particular, finite null expected cost is possible for coherent access if and only if $`\alpha>1`$ in the declared family. It is never possible with specimens at any $`0<\alpha<2`$. The finite coherent mean for $`\alpha>1`$ achieved by the construction is uniform in the input. No pointwise lower bound at every non-null input is implied.
+Different positive constants may depend on the fixed exponent, and on a fixed promise neighborhood if it is smaller than the displayed interval, not on the algorithm. The explicit constructions attain the log orders and have finite moments of every positive order strictly below their respective critical exponent. In particular, finite null expected cost is possible for coherent access if and only if $`\alpha>1`$ in the declared family. It is never possible with specimens at any $`0\lt \alpha\lt 2`$. The finite coherent mean for $`\alpha>1`$ achieved by the construction is uniform in the input. No pointwise lower bound at every non-null input is implied.
 
 ## Uniform approximate bias laws
 
@@ -98,9 +98,9 @@ For the general reversible/specimen interface the guarantee is uniform over admi
 
 | Exponent | Coherent | Specimens |
 |---|---|---|
-| $`0<\alpha<1`$ | $`\Theta_\alpha(\varepsilon^{-(1-\alpha)/\alpha})`$ | $`\Theta_\alpha(\varepsilon^{-(2-\alpha)/\alpha})`$ |
+| $`0\lt \alpha\lt 1`$ | $`\Theta_\alpha(\varepsilon^{-(1-\alpha)/\alpha})`$ | $`\Theta_\alpha(\varepsilon^{-(2-\alpha)/\alpha})`$ |
 | $`\alpha=1`$ | $`\Theta(\log(1/\varepsilon))`$ | $`\Theta(1/\varepsilon)`$ |
-| $`1<\alpha<2`$ | $`\Theta_\alpha(1)`$ | $`\Theta_\alpha(\varepsilon^{-(2-\alpha)/\alpha})`$ |
+| $`1\lt \alpha\lt 2`$ | $`\Theta_\alpha(1)`$ | $`\Theta_\alpha(\varepsilon^{-(2-\alpha)/\alpha})`$ |
 
 The lower bounds permit a nonzero bias at the null up to the error budget. The upper protocols have deterministic caps of order $`\varepsilon^{-1/\alpha}`$ and $`\varepsilon^{-2/\alpha}`$ in the respective interfaces. Those are constructive sufficient caps, **not** asserted to be optimal deterministic caps. Their expected costs also obey the stated upper orders uniformly in the input.
 
