@@ -1,0 +1,24 @@
+# Quantum Bernoulli Stopping Cost
+
+> A classical-output fractional-power Bernoulli factory with almost-sure actual stopping. The project compares repeated coherent invocations of a supplied unknown rotation against paid fresh, independent pure-state specimens, by proving matching null stopping-moment and uniform-approximation cost laws.
+
+The output is a single bit of probability c_alpha |sin(theta)|^alpha, with fixed 0 < alpha < 2 and specified normalization c_alpha. At theta=0, the optimal truncated mean E[min(T,N)] grows as N^(1-alpha) for alpha<1, log N for alpha=1, and a constant for alpha>1 in the coherent model; in the specimen model it grows as N^(1-alpha/2). The critical truncated moments, of order alpha and alpha/2 respectively, grow logarithmically in the matching constructions and have logarithmic lower bounds for every admissible exact protocol. Uniform probability approximation has corresponding matched orders for expected resource consumption at the null. These are resource-count results, not optimal deterministic-cap, gate-complexity, elapsed-time, or general quantum-versus-classical speedup claims.
+
+The specimen construction is inherited from Mendo's power-series Bernoulli factory; the fixed-length coherent-rotation versus quoin distinction and quadratic Grover-bias lower bound appear in Yoder's work. The additional content is actual stochastic stopping and the matched null moment and accuracy laws under the access assumptions specified in the model.
+
+## Authoritative scientific account
+
+- [README.md](README.md): project overview and scope.
+- [Model and statements](science/model.md): exact promised inputs, resource access, error criterion, main results and qualifiers.
+- [Coherent factory](science/coherent.md): Fourier-weight/hazard construction and charged reversible state-preparation implementation.
+- [Specimen factory](science/specimens.md): independent measured specimens, Mendo's fractional-power rule and its survival law.
+- [Stopping lower bounds](science/stopping-lower.md): active-branch arguments for arbitrary adaptive protocols, including the critical moments.
+- [Accuracy](science/accuracy.md): uniform approximate output probability and optimal expected null cost orders.
+- [Interpretation](science/interpretation.md): what the findings imply and do not imply about supplied interfaces.
+- [Related work](references/README.md): direct prior-art comparisons and explicit inherited contributions.
+- [Bibliographic records](references/bibliography.bib): cited primary sources.
+
+## Education and verification
+
+- [Learning route](learning/README.md): source bridge and project-intrinsic milestones.
+- [Verification guide](verification/README.md): reproducible finite checks and their limitations.
