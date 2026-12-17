@@ -32,9 +32,11 @@ The deterministic cutoffs just specified are sufficient construction caps. The e
 
 Consider any factory with $`|g(\theta)-f_\alpha(\theta)|\le\varepsilon`$ uniformly in the clean promised interval. Then at each prefix, (1) from the [stopped-instrument proof](stopping-lower.md) implies
 
+Equation (8):
+
 ```math
 \sqrt{(f_\alpha(\theta)-\varepsilon)_+}
-\le \sqrt{\varepsilon}+\sqrt{q_{N+1}}+D_N.\tag{8}
+\le \sqrt{\varepsilon}+\sqrt{q_{N+1}}+D_N.
 ```
 
 The error at the null is explicit. The rest of the proof uses the same actual charge distribution $`q_t`$ at that null, even for a factory that is permitted a small false output-one probability.

@@ -151,12 +151,12 @@ G\big|_{\mathrm{span}\{|b\rangle,|g\rangle\}}
 \end{pmatrix}.
 ```
 
-Hence $`\operatorname{Re}\langle\psi|G^k|\psi\rangle=\cos(2k\theta)`$. At $`p=0`$ or $`p=1`$ the prepared state is an eigenvector of $`G`$ with eigenvalue respectively $`1`$ or $`-1`$, so the formula remains valid at both endpoints.
+Hence $`\mathrm{Re}\langle\psi|G^k|\psi\rangle=\cos(2k\theta)`$. At $`p=0`$ or $`p=1`$ the prepared state is an eigenvector of $`G`$ with eigenvalue respectively $`1`$ or $`-1`$, so the formula remains valid at both endpoints.
 
 Prepare one control in $`|+\rangle`$. Apply controlled $`G^k`$ to the prepared state and measure the control in the X basis. Emit one for the minus result. The Hadamard-test probability is
 
 ```math
-\frac{1-\operatorname{Re}\langle\psi|G^k|\psi\rangle}{2}
+\frac{1-\mathrm{Re}\langle\psi|G^k|\psi\rangle}{2}
 =\sin^2(k\theta).
 ```
 

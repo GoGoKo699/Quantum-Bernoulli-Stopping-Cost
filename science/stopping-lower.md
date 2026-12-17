@@ -20,10 +20,12 @@ Before the first charged use, include every local operation that decides whether
 
 At cutoff $`N`$, let $`E_N`$ be the projector on the event “stopped with output one, or still active.” Since the algorithm eventually returns a bit with probability one, the eventual output-one probability $`g(\theta)`$ is at most the probability of this larger prefix event. At the null, the event has probability at most $`g(0)+q_{N+1}`$. The triangle inequality after projection gives
 
+Equation (1):
+
 ```math
 \sqrt{g(\theta)}\le
 \|E_N|\Psi_\theta^N\rangle\|
-\le\sqrt{g(0)+q_{N+1}}+D_N.\tag{1}
+\le\sqrt{g(0)+q_{N+1}}+D_N.
 ```
 
 This bound is valid for any adaptive receiver in the two declared access models. It remains valid for a uniformly approximate factory: then $`g(0)\le\varepsilon`$ and $`g(\theta)\ge f_\alpha(\theta)-\varepsilon`$, where $`f_\alpha(\theta)=c_\alpha\sin^\alpha\theta`$ near zero. For an exact factory take $`\varepsilon=0`$.
@@ -37,10 +39,12 @@ B_N=\sum_{t=1}^N\sqrt{q_t},
 
 one always has
 
+Equation (2):
+
 ```math
 \sqrt{q_{N+1}}\le\frac{B_N}{N},
 \qquad q_{N+1}\le\frac{A_N}{N},
-\qquad B_N^2\le N A_N.\tag{2}
+\qquad B_N^2\le N A_N.
 ```
 
 The following two estimates for $`D_N`$ distinguish the access models.
@@ -63,16 +67,20 @@ D_t&=\|V_tQ_{\theta,t}|\Psi_\theta^{t-1}\rangle
 
 Inducting from zero proves
 
+Equation (3):
+
 ```math
-D_N\le|\theta|B_N.\tag{3}
+D_N\le|\theta|B_N.
 ```
 
 For all large enough $`N`$, set $`\theta=1/N`$ inside the promised neighborhood. Since $`\sin x\ge x/2`$ for $`0\le x\le1`$, the target at this alternative has order $`N^{-\alpha}`$. For exact output, (1)–(3) give
 
+Equation (4):
+
 ```math
 c N^{-\alpha/2}\le\sqrt{f_\alpha(1/N)}
 \le\frac{2B_N}{N},
-\qquad B_N\ge c' N^{1-\alpha/2}.\tag{4}
+\qquad B_N\ge c' N^{1-\alpha/2}.
 ```
 
 Constants in the proof may depend on the fixed exponent and fixed parameter interval; none depend on the algorithm or on the cutoff in its large-$`N`$ regime.
@@ -121,11 +129,12 @@ A fresh specimen is the output of a source, not an executable rotation. This giv
 
 Use the same prefix flag and dilations. On an active branch a charge appends $`|\psi_\theta\rangle`$ (or $`|\psi_0\rangle`$ in the comparison). On a stopped branch it appends the same fixed dummy vector in both purifications, which is merely the padding of the common dilation. Angle-independent joint processing after the append is implemented by a common isometry. Let $`P_t`$ denote the active projector just before the append, so that
 
+Equation (5):
+
 ```math
 I_t:=\langle\Psi_0^t|\Psi_\theta^t\rangle
 =I_{t-1}+ (\cos\theta-1)
 \langle\Psi_0^{t-1}|P_t|\Psi_\theta^{t-1}\rangle .
-\tag{5}
 ```
 
 Indeed, the overlap factor on the active histories is the scalar $`\langle\psi_0|\psi_\theta\rangle=\cos\theta`$, while the overlap factor on the stopped histories is one. Active and stopped histories are orthogonal. This argument does not measure or erase stored specimens.
@@ -134,7 +143,7 @@ Put $`D_* =\max_{0\le t\le N} D_t`$. Taking real parts in the overlap iteration 
 
 ```math
 \begin{aligned}
-D_j^2&=2(1-\operatorname{Re} I_j)\\
+D_j^2&=2(1-\mathrm{Re} I_j)\\
 &\le 2(1-\cos\theta)
 \sum_{t=1}^j\sqrt{q_t q_t^{(\theta)}} .
 \end{aligned}
@@ -148,20 +157,24 @@ D_*^2\le\theta^2(A_N+D_*B_N).
 
 Solving this scalar quadratic inequality gives $`D_*\le |\theta|\sqrt{A_N}+\theta^2 B_N`$. From (2) one obtains
 
+Equation (6):
+
 ```math
 D_N\le D_*\le2|\theta|\sqrt{A_N}
-\qquad\text{whenever }\theta^2N\le1.\tag{6}
+\qquad\text{whenever }\theta^2N\le1.
 ```
 
 The argument is one-sided in the actual null charge distribution: it does not assume a known mean under the alternative, nor that the two stopping distributions coincide.
 
 Choose $`\theta=N^{-1/2}`$ at sufficiently large cutoffs. Its target one-probability is of order $`N^{-\alpha/2}`$. Combining (1), (2) and (6) for an exact factory gives
 
+Equation (7):
+
 ```math
 c N^{-\alpha/4}\le\sqrt{f_\alpha(N^{-1/2})}
 \le3\sqrt{A_N/N},
 \qquad
-\boxed{A_N\ge c' N^{1-\alpha/2}.}\tag{7}
+\boxed{A_N\ge c' N^{1-\alpha/2}.}
 ```
 
 This is a lower bound on arbitrary collective adaptive processing of the native quantum states, not just on receivers that first perform computational-basis measurements.
